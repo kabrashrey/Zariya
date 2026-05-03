@@ -1,0 +1,96 @@
+Create a fully functional e-commerce catalog website for a Gen Z-focused lifestyle brand selling aesthetic, craft-inspired products.
+
+Design style:
+
+* Playful, aesthetic, and modern (not too minimal)
+* Color palette: soft blue, cream, off-white, with subtle accents
+* Include cute doodles, soft illustrations, clean UI
+* Modern, rounded, easy-to-read fonts
+
+Brand concept:
+
+* A lifestyle brand that converts traditional Indian crafts into modern, minimal products
+
+⸻
+
+IMPORTANT: Use product images and pricing
+
+Create product listings using these items (use placeholder images if needed, with option to replace later):
+
+1. Bandhani Rug
+    Price: ₹450
+    Image: (add placeholder image box labeled “Upload Rug Image”)
+1. Pastel Rug
+    Price: ₹550
+    Image: (placeholder)
+3
+Curtains (Day + Night Set)
+    Price: ₹1450
+    Image: (placeholder)
+1. Lamp
+    Price: ₹1000
+    Image: (placeholder)
+1. Bag Charms
+    Price: ₹120
+    Image: (placeholder)
+
+⸻
+
+Website structure:
+
+* Home page (hero banner, featured products, brand story)
+* Shop page (all products with images + prices)
+* Categories:
+    * Rugs
+    * Curtains
+    * Lamps & Lighting
+    * Cushions
+    * Accessories
+
+⸻
+
+Product page must include:
+
+* Product image (replaceable)
+* Product name
+* Price
+* Short description
+* Add to cart button
+* Wishlist button
+
+⸻
+
+Core features:
+
+* Cart system
+* Wishlist
+* Search bar
+* Filters
+
+⸻
+
+Customization section:
+
+* “Customize Your Product”
+* Form or contact option
+
+⸻
+
+Contact section:
+
+* Email
+* Phone
+* Address
+
+⸻
+
+Technical:
+
+* Mobile-friendly
+* Clean layout
+* Easy navigation
+* Editable images (so I can upload my own product photos later)
+
+
+I do not need the functionality or the database setup, I just need to show this website as catalog or example. So avoid over-engineering.
+I just need to show Cart option, wishlist option, and contact details. They need not work.
